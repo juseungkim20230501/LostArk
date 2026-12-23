@@ -11,7 +11,7 @@ extract_ue3_placements.py`)을 사용해 **창술사 SkillCam UPK를 복호화�
 
 1. **UPK 경로는 base16 없이 바로 복호화된다.** `.lpk`(데이터 테이블)와 달리
    SkillCam은 `.upk`라서, 저장소에 이미 있는 UPK AES 키
-   (`V1ZEG1PL34V77SQW39A9I4VUW34T6L15`)로 AES-256 ECB + LZ4 복호화가 그대로 된다.
+   (값 생략)로 AES-256 ECB + LZ4 복호화가 그대로 된다.
 2. `STANDARD_SKILLCAM_LANCEMASTER`(물리 `NU5OQ5GQ9JN3PAAJ5H9UA5OJXH5NUXG.upk`)를
    복호화해 **ver 868 / names 338 / imports 83 / exports 214**를 정상 파싱했다.
 3. umodel은 이 Kismet/Matinee 클래스의 프로퍼티 값을 안 뿜지만, 이 파이프라인은

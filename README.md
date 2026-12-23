@@ -176,5 +176,5 @@ Data/     스킬, 애니메이션, 판정 데이터(JSON)
 팀이 정한 가이드([`CLAUDE.md`](https://github.com/juseungkim20230501/LostArk/blob/9497dad147485bd6baa910ffa36abb0b2373992e/CLAUDE.md), `.md/TEAM/`)에 맞춰 Claude Code를 설계, 구현, 디버깅에 사용했습니다.
 기능마다 계획서에 범위와 검증 방법을 먼저 적고, 구현한 뒤 빌드와 실행으로 확인하고 결과서를 남겼습니다.
 
-제 계획서와 결과서는 [`.md/JS/`](https://github.com/juseungkim20230501/LostArk/tree/9497dad147485bd6baa910ffa36abb0b2373992e/.md/JS) 아래에 140여 개 있습니다.
+제 계획서와 결과서는 [`.md/JS/`](.md/JS) 아래에 140여 개 있습니다.
 위 각 절의 "당시 기록" 링크가 그중 일부입니다.
